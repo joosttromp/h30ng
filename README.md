@@ -83,7 +83,11 @@ Do not attach firmware images, radio backups or pairing keys to an issue: they c
 
 ## Support the project
 
-H30NG is free and open source. If it is useful to you, you can support its development with a donation through [Ko-fi](https://ko-fi.com/joosttromp) or [PayPal](https://www.paypal.me/JJMTromp). Donations are voluntary and do not include support or warranty.
+H30NG is free and open source. If it is useful to you, you can support its development with a donation.
+
+<a href="https://ko-fi.com/joosttromp"><img src="https://img.shields.io/badge/Support_on_Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white" height="40" alt="Support on Ko-fi"></a>&nbsp;&nbsp;<a href="https://www.paypal.me/JJMTromp"><img src="https://img.shields.io/badge/Donate_with_PayPal-003087?style=for-the-badge&logo=paypal&logoColor=white" height="40" alt="Donate with PayPal"></a>
+
+Donations are voluntary and do not include support or warranty.
 
 ## Contact
 
