@@ -81,6 +81,10 @@ Reports from other controllers are welcome, particularly from Android versions t
 
 Do not attach firmware images, radio backups or pairing keys to an issue: they contain manufacturer software or data unique to your device.
 
+## Support the project
+
+H30NG is free and open source. If it is useful to you, you can support its development with a donation through [Ko-fi](https://ko-fi.com/joosttromp) or [PayPal](https://www.paypal.me/JJMTromp). Donations are voluntary and do not include support or warranty.
+
 ## Contact
 
 joost [dot] tromp [at] gmail [dot] com
