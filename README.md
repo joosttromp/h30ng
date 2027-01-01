@@ -12,7 +12,7 @@ H30NG makes the functions of the controller available in one app on the controll
 
 H30NG is an independent project. It is not affiliated with or supported by Skydroid.
 
-![Overview page of H30NG](docs/images/overview.png)
+![Skydroid H30 with the Overview page of H30NG](docs/images/h30ng.jpg)
 
 ## Features
 
