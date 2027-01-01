@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- below 10 W "Charging slowly", 10-20 W "Charging", above 20 W "Charging rapidly" -->
+    <integer name="config_chargingSlowlyThreshold">10000000</integer>
+    <integer name="config_chargingFastThreshold">20000000</integer>
+</resources>

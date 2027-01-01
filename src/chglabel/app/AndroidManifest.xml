@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- H30NG charging label: SystemUI thresholds (µW). Android: <slow = "Charging slowly", >fast = "Charging rapidly". -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.h30ng.overlay.chargelabel"
+    android:versionCode="1" android:versionName="1.0">
+    <overlay android:targetPackage="com.android.systemui" android:priority="40"/>
+    <application android:hasCode="false"/>
+</manifest>

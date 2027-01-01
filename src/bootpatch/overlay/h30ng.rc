@@ -1,0 +1,110 @@
+# H30NG boot patch services (Magisk overlay.d; run by the init core inside the boot image, no Magisk app needed).
+on post-fs-data
+    start h30ng_boot
+
+on boot
+    start h30ng_pd9v
+
+# switched off and charging: sticks, USB-A, fan, speaker, Ethernet and radio off, as early as possible (again at "charger" to be sure)
+on init && property:ro.bootmode=charger
+    start h30ng_chgoff
+
+on charger
+    start h30ng_chgoff
+    start h30ng_pd9v
+    start h30ng_chgadb
+
+# USB debugging in Android: every computer or only approved ones (at boot and when the app asks)
+service h30ng_adb /system/bin/sh ${MAGISKTMP}/h30ng_adb.sh
+    user root
+    group root
+    seclabel u:r:magisk:s0
+    oneshot
+    disabled
+
+service h30ng_chgoff /system/bin/sh ${MAGISKTMP}/h30ng_chgoff.sh
+    user root
+    group root
+    seclabel u:r:magisk:s0
+    oneshot
+    disabled
+
+# USB debugging while switched off, as set in the app
+service h30ng_chgadb /system/bin/sh ${MAGISKTMP}/h30ng_chgadb.sh
+    user root
+    group root
+    seclabel u:r:magisk:s0
+    oneshot
+    disabled
+
+on property:sys.boot_completed=1
+    start h30ng_late
+
+service h30ng_late /system/bin/sh ${MAGISKTMP}/h30ng_late.sh
+    user root
+    group root
+    seclabel u:r:magisk:s0
+    oneshot
+    disabled
+
+# once per boot: power switch pins, device access for the app, boot animation, starts the optional parts below
+service h30ng_boot /system/bin/sh ${MAGISKTMP}/h30ng_boot.sh
+    user root
+    group root
+    seclabel u:r:magisk:s0
+    oneshot
+    disabled
+
+# USB-PD 9 V, in Android and in off-mode charging
+service h30ng_pd9v /system/bin/sh ${MAGISKTMP}/h30ng_pd9v.sh
+    user root
+    group root
+    seclabel u:r:magisk:s0
+    disabled
+
+# boot animation from the app (at boot and when the app asks)
+service h30ng_anim /system/bin/sh ${MAGISKTMP}/h30ng_anim.sh
+    user root
+    group root
+    seclabel u:r:magisk:s0
+    oneshot
+    disabled
+
+# low-latency sound fix: keeps the choice of the app for the next start
+service h30ng_sound /system/bin/sh ${MAGISKTMP}/h30ng_sound.sh
+    user root
+    group root
+    seclabel u:r:magisk:s0
+    oneshot
+    disabled
+
+# fixed Ethernet MAC address (at boot and when the app asks)
+service h30ng_mac /system/bin/sh ${MAGISKTMP}/h30ng_mac.sh
+    user root
+    group root
+    seclabel u:r:magisk:s0
+    oneshot
+    disabled
+
+# SSH server, off unless switched on in the app
+service h30ng_ssh /system/bin/sh ${MAGISKTMP}/h30ng_ssh.sh
+    user root
+    group root
+    seclabel u:r:magisk:s0
+    disabled
+
+# Debian: install / start / stop / remove, as written in /data/system/h30ng/debian.req
+service h30ng_debian /system/bin/sh ${MAGISKTMP}/h30ng_debian.sh
+    user root
+    group root
+    seclabel u:r:magisk:s0
+    oneshot
+    disabled
+
+# kernel log for "Save diagnostics"
+service h30ng_dmesg /system/bin/sh -c "dmesg > /data/system/h30ng/dmesg.txt; chown system:system /data/system/h30ng/dmesg.txt"
+    user root
+    group root
+    seclabel u:r:magisk:s0
+    oneshot
+    disabled

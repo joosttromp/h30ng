@@ -1,0 +1,10 @@
+#define DROPBEAR_SMALL_CODE 0
+#define DO_MOTD 0
+#define INETD_MODE 0
+#define DROPBEAR_X11FWD 0
+#define DROPBEAR_SFTPSERVER 1
+#define SFTPSERVER_PATH "/data/h30ng/debian/usr/lib/openssh/sftp-server"
+#define DEFAULT_ROOT_PATH "/sbin:/system/sbin:/system/bin:/system/xbin:/vendor/bin:/vendor/xbin"
+#define DROPBEAR_SK_KEYS 0
+#define MAX_AUTH_TRIES 5
+#define DROPBEAR_PATH_SSH_PROGRAM "/system/bin/ssh"

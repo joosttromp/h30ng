@@ -1,0 +1,503 @@
+{
+ "version": "1.18",
+ "kit": {
+  "own": "e7a60a455affe9810cad91ca267695e05e5a76d126af7967f62673cc671208f4",
+  "magisk": "dd596c85b9be425ebf27f451a97376c7f7910b4bcb78c67f1e8c5ef46743e48b"
+ },
+ "images": [
+  {
+   "id": "lt9211_20230625",
+   "family": "LT9211",
+   "build": "H30_A01B01_20230625",
+   "kernel": "Linux version 4.4.153-perf (daidi@daidi-MS-7D36) (gcc version 4.9.x 20150123 (prerelease) (GCC) ) #2 SMP PREEMPT Sun Jun 25 11:57:07 CST 2023",
+   "clean": true,
+   "size": 54050816,
+   "sha256": "dfb862383169c02a6bc72ec202b151dd5aafa68fd6a8ecdbdfe641e67a23503e",
+   "patched_size": 57352192,
+   "patched_sha256": "631c33db5d9b484a897db9a3c3bea378d93fe2bfa32fcbc998d440e06dc8812e",
+   "restore_sha256": "faeb446ba20162de399b22ad3f270113561028aca326480f6b16d9e309286292",
+   "payload": {
+    "size": 1781660,
+    "sha256": "0a3cf8af380eab70e666463a8448d1184192372e1ee9c5bb13f5c8b2c955034b",
+    "headers": [
+     "FILE_HASH=Cjz4rzgOq3DmZkY6hEjRGEGSNy4e6cW7E/XIsslVA0s=",
+     "FILE_SIZE=1781660",
+     "METADATA_HASH=OoqKEpcymml+Y3VjSaBT67MO+mtMw4SLZieBf/JlUzo=",
+     "METADATA_SIZE=32641"
+    ]
+   },
+   "older": [
+    {
+     "version": "1.0",
+     "size": 55001088,
+     "sha256": "9f8c86ef3902ae576525927c26664d0a54a3675e845b8cd46d236962f31a1752"
+    },
+    {
+     "version": "1.1",
+     "size": 55001088,
+     "sha256": "7329a92a1f3f621bce5a0e939fccfafe31a83edf21ae4b26abda1d38a8e97e90"
+    },
+    {
+     "version": "1.10",
+     "size": 57348096,
+     "sha256": "18dc576de5655e222c7e8bd012fbfaee1a8adb8c0dc3c55c47d45d6da05ac880"
+    },
+    {
+     "version": "1.12",
+     "size": 57348096,
+     "sha256": "f731a98a73b1ccd064f5d0a5402edea76a12e363979115b59a347313a99b033b"
+    },
+    {
+     "version": "1.13",
+     "size": 57348096,
+     "sha256": "04dc4cbd09eb56d954ca65ff08c25d13cfe1e31c60d74f78b452c17ffeac04ad"
+    },
+    {
+     "version": "1.14",
+     "size": 57348096,
+     "sha256": "b3b6091fca45d6560ab1ba1999ddd2746abebf5cb8a81e73f6ed56d4772e6ac9"
+    },
+    {
+     "version": "1.15",
+     "size": 57348096,
+     "sha256": "93d568c1ce207520f06df3879a038b0a0116437946adf1af309950f681f2458e"
+    },
+    {
+     "version": "1.16",
+     "size": 57348096,
+     "sha256": "d486559bb4335a6d2aa9fab32e5da313d56d83b27187e6adc63ba14442dce294"
+    },
+    {
+     "version": "1.17",
+     "size": 57348096,
+     "sha256": "e1b38c3aec2f194477af8dad5ae15016b76c04ff92e15ed8679cf67da6e1de0f"
+    },
+    {
+     "version": "1.2",
+     "size": 55001088,
+     "sha256": "38e117473688440a01d9ab1ecaf8b31f02e72dfd50583ca8cfbcfcc9bd8f363c"
+    },
+    {
+     "version": "1.4",
+     "size": 55005184,
+     "sha256": "ae0b12484564e54bf9d6e5ad77692815e1f981292ceea97d883bf2075a4cd665"
+    },
+    {
+     "version": "1.5",
+     "size": 55001088,
+     "sha256": "6b5fcd2c571fa7e86d79339cb9f611b2588dc3e1f6b9a05b8a2569d983fdfd54"
+    },
+    {
+     "version": "1.6",
+     "size": 55001088,
+     "sha256": "050969185ab5b8aa3084e3c62016a70eac400878b921a14de5c5473ba8926695"
+    },
+    {
+     "version": "1.7",
+     "size": 55001088,
+     "sha256": "32de4308ce41fc3d4d397df97fd4bc1a1ecc65f2ab9dbd5676837f9b3b6625cb"
+    },
+    {
+     "version": "1.8",
+     "size": 55001088,
+     "sha256": "12d7f7655acf43a6dea4cf78909efd6c41897751e6462454edc97ff6df174d61"
+    },
+    {
+     "version": "1.9",
+     "size": 57344000,
+     "sha256": "92a3386e3d5402630b8ce42c7a0f0accf7214386ace8219a0482aa0602cb850c"
+    }
+   ]
+  },
+  {
+   "id": "lt9211_20230908",
+   "family": "LT9211",
+   "build": "H30_A01B01_20230908",
+   "kernel": "Linux version 4.4.153-perf (daidi@daidi-MS-7D36) (gcc version 4.9.x 20150123 (prerelease) (GCC) ) #6 SMP PREEMPT Sat Sep 9 16:40:02 CST 2023",
+   "clean": true,
+   "size": 54050816,
+   "sha256": "ab90d0f0b1d0004c89578b6a6acfcf9dd0e3b9b709673300a7b142052dbaa352",
+   "patched_size": 57352192,
+   "patched_sha256": "3462c69dbbaacbe4296d16ee2d644b7828c8f80e688e07e96920c409f21b723d",
+   "restore_sha256": "c9d124a5b4e79ad35e8deba8cc6031ac204cbf468bbb7aba54009c9265616f62",
+   "payload": {
+    "size": 1781109,
+    "sha256": "c26d5ecbda6d9b36cdd9e18fc4ca56ceb62534d9ea8274e7c727cbae24d284ca",
+    "headers": [
+     "FILE_HASH=wm1ey9ptmzbN2eGPxMpWzrYlNNnqgnTnxyfLriTShMo=",
+     "FILE_SIZE=1781109",
+     "METADATA_HASH=deEyEm3t8L2qigeR6JNrz6/En0jk1tderW9wW5VRZOA=",
+     "METADATA_SIZE=32641"
+    ]
+   },
+   "older": [
+    {
+     "version": "1.0",
+     "size": 55001088,
+     "sha256": "84fc93f560da77e5d245a3dd96f3047fcbd84c3286ee07f348a6574091d216f6"
+    },
+    {
+     "version": "1.1",
+     "size": 55001088,
+     "sha256": "eb358739ed5b386224fe3a0c50999d4bda15d05334caeaab24cab95b3c9bd023"
+    },
+    {
+     "version": "1.10",
+     "size": 57348096,
+     "sha256": "6b2fe8380fdfab2c6628c92373ff998ece4b0cb2fc2b7b1cbdc6ec377a45f15e"
+    },
+    {
+     "version": "1.12",
+     "size": 57348096,
+     "sha256": "04bdf12a8720f728a6e8e37914f6f5b92acba363d76fe422abaf1d193716751a"
+    },
+    {
+     "version": "1.13",
+     "size": 57348096,
+     "sha256": "7eba9c212e748d5f79a3053a231a7f1916e717dd463cd8984b6acdf67ab61421"
+    },
+    {
+     "version": "1.14",
+     "size": 57348096,
+     "sha256": "7fd4c69e872edeaa74cad399e24bd38bb77322d47de92a83c9040650f5639b06"
+    },
+    {
+     "version": "1.15",
+     "size": 57348096,
+     "sha256": "f66344ce7d0055473ee116d86987b4bbc5528173abfe17bc30c842fe5f4e9f28"
+    },
+    {
+     "version": "1.16",
+     "size": 57348096,
+     "sha256": "31c799715919ec7259c0eb830031f859a6bad25b05d8980a434be045b35f6268"
+    },
+    {
+     "version": "1.17",
+     "size": 57348096,
+     "sha256": "99efed8a969dc7acf543bce037189235a5655b259ce655f88ec2d007ed51b8f1"
+    },
+    {
+     "version": "1.2",
+     "size": 55001088,
+     "sha256": "609628e39ce77620eca94bcbc964371c29704fcf3f2743bbf11549df2ec58436"
+    },
+    {
+     "version": "1.4",
+     "size": 55005184,
+     "sha256": "9489822926c3a56e84d6477da052dbce9215b7adb87705442ea64cb8547ffac6"
+    },
+    {
+     "version": "1.5",
+     "size": 55001088,
+     "sha256": "357afa938f4946e2b82536d4cdd7ddae5f55fccf787d899a4f9faa61df89c266"
+    },
+    {
+     "version": "1.6",
+     "size": 55001088,
+     "sha256": "9688540f11ac1bccc1652b7d659a36e9ca13f381295f4ee2a9e77d004f0c0a11"
+    },
+    {
+     "version": "1.7",
+     "size": 55001088,
+     "sha256": "f1c6cf366216c4229245e218286bab90a7f0c94de0ff57131b3c42e2ae7aea0f"
+    },
+    {
+     "version": "1.8",
+     "size": 55001088,
+     "sha256": "3214884adcaa8302d14278f48632c36d21bb193cdfe1cba746adae877d4ec48a"
+    },
+    {
+     "version": "1.9",
+     "size": 57344000,
+     "sha256": "952beddef03e2d3291191d07c7342bc39d969c3ef027ea5d3ceef4b34d7aa980"
+    }
+   ]
+  },
+  {
+   "id": "mipi_20231227",
+   "family": "MIPI",
+   "build": "H30_MIPI_20231227",
+   "kernel": "Linux version 4.4.153-perf (daidi@daidi-MS-7D36) (gcc version 4.9.x 20150123 (prerelease) (GCC) ) #1 SMP PREEMPT Wed Dec 27 17:18:45 CST 2023",
+   "clean": true,
+   "size": 54046720,
+   "sha256": "64c68f906b769d962103ae1ab909c127e725a29ecff26b814aac886f2246965a",
+   "patched_size": 57344000,
+   "patched_sha256": "35980a81d20ac08bd6fd153d34498cc531827c954c0701a412cf35cd0c55144e",
+   "restore_sha256": "0c299dc88f40e8194df119ea6ff2e7cf22258615c14112c911e1ccdc6a67ee0e",
+   "payload": {
+    "size": 1780432,
+    "sha256": "6a21a3a8385dc0aea4580cb78f03845e1129ea125c3565c1ee5aec45fb68bd94",
+    "headers": [
+     "FILE_HASH=aiGjqDhdwK6kWAy3jwOEXhEp6hJcNWXB7lrsRftovZQ=",
+     "FILE_SIZE=1780432",
+     "METADATA_HASH=aOc/d+zt6/nGSfOUJTIIhHkFO+4oK9zU+8qXrxHf4ug=",
+     "METADATA_SIZE=32641"
+    ]
+   },
+   "older": [
+    {
+     "version": "1.0",
+     "size": 54992896,
+     "sha256": "733a23fb1264902de0ca2be05eb8223727b2e0e11d0428f76756fd960a235bc4"
+    },
+    {
+     "version": "1.1",
+     "size": 54992896,
+     "sha256": "a84040628608923b66a9c6c5d00bb709745467ff5c3af4451527fce4e28bbc1c"
+    },
+    {
+     "version": "1.10",
+     "size": 57339904,
+     "sha256": "444eaa74754f29e5f0dd54ee03f7e669570d93098f6c44881a2b57c8eebe94dc"
+    },
+    {
+     "version": "1.12",
+     "size": 57339904,
+     "sha256": "49a48e7c3affae8c008948669122a3fdb639489e5000a2a78f4b391c9df52e4b"
+    },
+    {
+     "version": "1.13",
+     "size": 57339904,
+     "sha256": "6c1a796ff9cc5941cac54a56573f9294ee2c89ca1b3ab4e371a0fa46bf8e0b48"
+    },
+    {
+     "version": "1.14",
+     "size": 57339904,
+     "sha256": "d9e35f77a4237247b961a3a77d9e5c20af54a54960ef676cfc3638f11d6ca2b8"
+    },
+    {
+     "version": "1.15",
+     "size": 57339904,
+     "sha256": "f144f9b253fdaf23553b91ad78732d8243a083c9495d397f3fa7da27ed6456b0"
+    },
+    {
+     "version": "1.16",
+     "size": 57339904,
+     "sha256": "282c0af95970e8a726bb05c853838acdc3c54a5a25d7a44805432a005dec7acc"
+    },
+    {
+     "version": "1.17",
+     "size": 57339904,
+     "sha256": "93b2d7b2ccd1d0b89496e4ada5532ce9e1fddd78e77388119919af69160d6a91"
+    },
+    {
+     "version": "1.2",
+     "size": 54992896,
+     "sha256": "0fd92b655f1bfff3c081b12ba7cc9420e5588e91ffaca86c18fd047665c60a59"
+    },
+    {
+     "version": "1.4",
+     "size": 54996992,
+     "sha256": "5a0831118204e3e0efb5c2e74f8ebe7be55457db7b55c13ce4451cb664793bb3"
+    },
+    {
+     "version": "1.5",
+     "size": 54992896,
+     "sha256": "b03bc8a6a7bc3bc2a36e045d2395aabcb3d8bc7f6b76fb18f9f1a6c64c7bf5d0"
+    },
+    {
+     "version": "1.6",
+     "size": 54992896,
+     "sha256": "ab9875cf69b9fe86c5d25b2949efa9d8a280abf129edf98456bd1280b6c5228a"
+    },
+    {
+     "version": "1.7",
+     "size": 54992896,
+     "sha256": "5039604fdcc7f7a16e3757e2b52ace8f1c2a3f2f30afbf73650e507916c2b1a3"
+    },
+    {
+     "version": "1.8",
+     "size": 54992896,
+     "sha256": "db9fc01ec5e032104c4e137282b8971276f1c63078912dd7341ad6c60f775332"
+    },
+    {
+     "version": "1.9",
+     "size": 57335808,
+     "sha256": "b532a6863b7f481776132a558a87a34ee5eb978e88c624827630fdead1a54c34"
+    }
+   ]
+  },
+  {
+   "id": "mipi_20240131",
+   "family": "MIPI",
+   "build": "H30_MIPI_20240131",
+   "kernel": "Linux version 4.4.153 (daidi@daidi-MS-7D36) (gcc version 4.9.x 20150123 (prerelease) (GCC) ) #1 SMP PREEMPT Wed Jan 31 15:46:44 CST 2024",
+   "clean": true,
+   "size": 56107008,
+   "sha256": "9d565897dbb8196140373a55ac36998d2bb8f34eec38d6150290d16eea945ed5",
+   "patched_size": 59404288,
+   "patched_sha256": "87c43769bcddd69d2fc827f9bac2ea277d22a6592f439aa3e4e0bb2293dc9b7d",
+   "restore_sha256": "8bbf327377e0f49678f9ecc0cb269783f7546800a7afcaa43a3af4ab916fbb10",
+   "payload": {
+    "size": 1992098,
+    "sha256": "4328aaf83c7f0ce4810015e7057180a7b051d965dfe14236818c701858f2e240",
+    "headers": [
+     "FILE_HASH=Qyiq+Dx/DOSBABXnBXGAp7BR2WXf4UI2gYxwGFjy4kA=",
+     "FILE_SIZE=1992098",
+     "METADATA_HASH=ETNSSvs3YSZUo0qAfZcX+xC4YUgSbSQ9EqYbg12nnJw=",
+     "METADATA_SIZE=32745"
+    ]
+   },
+   "older": [
+    {
+     "version": "1.0",
+     "size": 57053184,
+     "sha256": "cd957ad16b5e589d57695659eb6339f2ef09d8e980f30f32af71293a1ecb7a35"
+    },
+    {
+     "version": "1.1",
+     "size": 57053184,
+     "sha256": "eba19b5ded402ff6fe94af7c1204956737665d22cc979e1e03afad2f5c8aa9d0"
+    },
+    {
+     "version": "1.10",
+     "size": 59400192,
+     "sha256": "12148516ae237c536afba9a04befe959206f483509764baf2c7c3649af12cf61"
+    },
+    {
+     "version": "1.12",
+     "size": 59400192,
+     "sha256": "8305faba4ce4ee2b99bf8c63d7efeb88daf6be46d4e1dbe9983c4cd732d6a3f7"
+    },
+    {
+     "version": "1.13",
+     "size": 59400192,
+     "sha256": "c7e8b91554b8a05a27402a61d8bf7c1a5b02effcc2a448bbb12f1f7ca07ff624"
+    },
+    {
+     "version": "1.14",
+     "size": 59400192,
+     "sha256": "0e2bd4b383c6ea2a753b90419bee968df8ac9df45a1f3925707e028dbc87d9c5"
+    },
+    {
+     "version": "1.15",
+     "size": 59400192,
+     "sha256": "3819c68f7177bbc90efe812e9bda1128d7c3e518a09ca8cc246df4606ea53a6a"
+    },
+    {
+     "version": "1.16",
+     "size": 59404288,
+     "sha256": "8ce520d4e0dc6ab3d107d515fefa33bb6e94103021c472439c77e8f9d85cb008"
+    },
+    {
+     "version": "1.17",
+     "size": 59404288,
+     "sha256": "7cca72cde17b45a6c3119507a07a0f94edede1aff534d989e32bee5267753459"
+    },
+    {
+     "version": "1.2",
+     "size": 57053184,
+     "sha256": "872ee0b214de5dc3fa6a450e9a8287477c99342f56edfa539d9b31ca4c2ace24"
+    },
+    {
+     "version": "1.4",
+     "size": 57057280,
+     "sha256": "2db32a77963552b50d508d3fd777151a781a5f87ef5f9b9d3ad780c0dd336d5d"
+    },
+    {
+     "version": "1.5",
+     "size": 57053184,
+     "sha256": "7e530f412decce811196205b86990f4ce8a25edeaaa9e5cf564ef104a04f56e3"
+    },
+    {
+     "version": "1.6",
+     "size": 57053184,
+     "sha256": "736b2df37bf3e4a2ed802e05ba6db56419bafcb159c7e38f8072f0e7e4f84896"
+    },
+    {
+     "version": "1.7",
+     "size": 57053184,
+     "sha256": "d8c0297f876ab854f01dbfc707f849e24ee3ccf350e42d54eb2d5134adb5e3ab"
+    },
+    {
+     "version": "1.8",
+     "size": 57053184,
+     "sha256": "69c3ebaa7ee7a53b63d453e30c1bd335cbee20e4fd75fa40f56bf967546b25f7"
+    },
+    {
+     "version": "1.9",
+     "size": 59400192,
+     "sha256": "2195e74100bf51973fa3afd7abf55269c8c0629d900d2701ffa3b0533c661fe9"
+    }
+   ]
+  },
+  {
+   "id": "lt9211_20230625_k4",
+   "family": "LT9211",
+   "build": "H30_A01B01_20230625",
+   "kernel": "Linux version 4.4.153-perf (daidi@daidi-MS-7D36) (gcc version 4.9.x 20150123 (prerelease) (GCC) ) #4 SMP PREEMPT Mon Jun 26 16:26:44 CST 2023",
+   "clean": true,
+   "size": 54050816,
+   "sha256": "b1ec564078f372df3b3690141c5e3593288c92c8b5be33693e0843c450dbd38e",
+   "patched_size": 57352192,
+   "patched_sha256": "45b107782c32fda7c04acccaa799cdc30e0c4ec8503f083c57eff5af15437ff0",
+   "restore_sha256": "1ddeabc97622f20a85d2c3049f2199eedbeda6969c3dd332ecc8fdc0262db4ef",
+   "payload": {
+    "size": 1781179,
+    "sha256": "030200b274effe30c333cb0c40335f7c5f4b3d9f6adfe0b83d59fbf59c13f780",
+    "headers": [
+     "FILE_HASH=AwIAsnTv/jDDM8sMQDNffF9LPZ9q3+C4PVn79ZwT94A=",
+     "FILE_SIZE=1781179",
+     "METADATA_HASH=IWAYeTvnqrwSLuwe35p2Rpal7LeqH/hXGgJ/8xIoJQE=",
+     "METADATA_SIZE=32641"
+    ]
+   },
+   "older": [
+    {
+     "version": "1.10",
+     "size": 57348096,
+     "sha256": "4eeda12110e03189653d4466394a874b5cbc0dde33d8e82311268ca03ebfb06a"
+    },
+    {
+     "version": "1.12",
+     "size": 57348096,
+     "sha256": "5e4ade94bb8869a8b0c51a7fa8962e315b8054149edf26ac0ccf6ca17c71918e"
+    },
+    {
+     "version": "1.13",
+     "size": 57348096,
+     "sha256": "4cd5d8d962d7d421f6e729b782f67f67848e4408c55c1f5897da55f9653d1ffc"
+    },
+    {
+     "version": "1.14",
+     "size": 57348096,
+     "sha256": "931d2941def5201d5308deb0a2199f5f20450ffaa6de5a302c8a56bd19e523fb"
+    },
+    {
+     "version": "1.15",
+     "size": 57348096,
+     "sha256": "e60715a8eea5dd8ce1630ca7e4f8babe4f2b9659d3bb87f4289e92152c334d92"
+    },
+    {
+     "version": "1.16",
+     "size": 57348096,
+     "sha256": "ca0a2f35902b7fd4cc9dfd50ea504cda5e58db40a8538415fc1ccdb8e64c2b28"
+    },
+    {
+     "version": "1.17",
+     "size": 57348096,
+     "sha256": "ffb29b4a6ef426ef57b93af274c641b39086041eb306f743196fa62197f966f0"
+    },
+    {
+     "version": "1.8",
+     "size": 55001088,
+     "sha256": "de65ba25bd7d2a50bd423b24ad2c5165eff8cbedacb099df97e7040f0ce2e54e"
+    },
+    {
+     "version": "1.9",
+     "size": 57344000,
+     "sha256": "c0e54554edd8263fccb607a99760fb1a0ee707005e1023610c38870da17917b5"
+    }
+   ]
+  },
+  {
+   "id": "lt9211_20230624_mod",
+   "family": "LT9211",
+   "build": "H30_A01B01_20230624",
+   "size": 54525952,
+   "sha256": "7df65ba1873c0657aa12437c7f1a554e789a312dc9495970960612e235066f84",
+   "clean": false,
+   "reason": "this boot image has been modified by someone else"
+  }
+ ]
+}

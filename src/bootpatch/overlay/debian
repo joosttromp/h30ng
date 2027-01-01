@@ -1,0 +1,8 @@
+#!/system/bin/sh
+# Shell (or one command) in the H30's Debian. Usage: debian [command ...]
+R=/data/h30ng/debian
+[ -x $R/bin/bash ] || [ -L $R/bin ] || { echo "Debian is not installed (H30NG app)"; exit 1; }
+grep -q " $R/proc " /proc/mounts || { echo "Debian is not started (H30NG app)"; exit 1; }
+sh ${0%/*}/h30ng_dns.sh 2>/dev/null
+[ $# -eq 0 ] && set -- /bin/bash -l
+exec chroot $R /usr/bin/env -i HOME=/root TZ="$(getprop persist.sys.timezone)" TERM="${TERM:-xterm}" LANG=C.UTF-8 PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin "$@"
