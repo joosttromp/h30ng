@@ -4,8 +4,9 @@ An open-source control app, boot patch, stick firmware and air unit firmware for
 
 H30NG makes the functions of the controller available in one app on the controller itself. No computer is required for normal use.
 
-**📖 [User manual](docs/USER_GUIDE.md)**: all pages of the app, explained with images  
-**🔧 [Installation guide](docs/INSTALL.md)**: start here with a new controller
+### 📖 [User manual](docs/USER_GUIDE.md): all pages of the app, explained with images
+
+### 🔧 [Installation guide](docs/INSTALL.md): start here with a new controller
 
 > **Beta software.** H30NG changes the boot image and the stick firmware of a device that controls aircraft. Read [Safety and known limitations](docs/LIMITATIONS.md) before use, and test every configuration with the propellers removed. Use is at your own risk.
 
