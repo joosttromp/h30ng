@@ -1,4 +1,4 @@
-# User guide
+# User manual
 
 The menu on the left opens the pages of the app. The power menu (restart, power off, fastboot, screen off) is at the bottom of the menu. **Full screen** on the Overview page hides the Android status and navigation bars.
 
@@ -167,7 +167,7 @@ Each power switch has a setting for **now** and one for **at boot**. By default 
     - [Installation](INSTALL.md)
     - [Recovery](RECOVERY.md)
   - **Use**
-    - User guide (this document)
+    - User manual (this document)
       - [Internal radio and air units](RADIO.md)
       - [ELRS and mLRS modules](MODULES.md)
       - [Sharing](SHARING.md)

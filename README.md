@@ -4,6 +4,9 @@ An open-source control app, boot patch, stick firmware and air unit firmware for
 
 H30NG makes the functions of the controller available in one app on the controller itself. No computer is required for normal use.
 
+**📖 [User manual](docs/USER_GUIDE.md)**: all pages of the app, explained with images  
+**🔧 [Installation guide](docs/INSTALL.md)**: start here with a new controller
+
 > **Beta software.** H30NG changes the boot image and the stick firmware of a device that controls aircraft. Read [Safety and known limitations](docs/LIMITATIONS.md) before use, and test every configuration with the propellers removed. Use is at your own risk.
 
 H30NG is an independent project. It is not affiliated with or supported by Skydroid.
@@ -29,6 +32,7 @@ Android, the installed apps and the control link of the controller remain in pla
 1. Check [compatibility](docs/COMPATIBILITY.md).
 2. Read [safety and known limitations](docs/LIMITATIONS.md).
 3. Follow the [installation guide](docs/INSTALL.md).
+4. Learn the app with the [user manual](docs/USER_GUIDE.md).
 
 ## Documentation
 
@@ -38,7 +42,7 @@ Android, the installed apps and the control link of the controller remain in pla
 |---|---|
 | [Compatibility](docs/COMPATIBILITY.md) | Hardware types, Android versions, radio firmware |
 | [Installation](docs/INSTALL.md) | App, boot patch, stick firmware, updates, removal |
-| [User guide](docs/USER_GUIDE.md) | All pages of the app, with images |
+| [User manual](docs/USER_GUIDE.md) | All pages of the app, with images |
 | [Internal radio and air units](docs/RADIO.md) | Pairing, link modes, synchronization, modem updates, wiring |
 | [ELRS and mLRS modules](docs/MODULES.md) | Trainer jack, baud rates, telemetry, Lua scripts |
 | [Sharing](docs/SHARING.md) | MAVLink, video and internet sharing |
@@ -75,3 +79,7 @@ Third-party components, their licences and acknowledgements: [THIRD_PARTY.md](TH
 Reports from other controllers are welcome, particularly from Android versions that are not in the [compatibility list](docs/COMPATIBILITY.md). Please include the H30NG version, the Android build number and the file created with **System > Diagnostics > Save diagnostics**. Review that file before you publish it.
 
 Do not attach firmware images, radio backups or pairing keys to an issue: they contain manufacturer software or data unique to your device.
+
+## Contact
+
+joost [dot] tromp [at] gmail [dot] com
